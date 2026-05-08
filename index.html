@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Do you love me?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="site-shell" aria-live="polite">
+      <section class="screen screen-love is-active" id="love-screen">
+        <div class="ambient-grid" aria-hidden="true"></div>
+        <div class="floating-notes" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="love-layout">
+          <figure class="question-gif">
+            <img src="Q.gif" alt="A very pleading tiny friend" />
+          </figure>
+
+          <div class="question-copy">
+            <p class="eyebrow">one tiny question</p>
+            <h1>Do you love me?</h1>
+            <p class="tease-line" id="tease-line">Choose wisely. My dramatic era is ready.</p>
+          </div>
+
+          <div class="answer-row" id="answer-row">
+            <button class="answer-button yes-button" id="yes-button" type="button">
+              Yes
+            </button>
+            <button class="answer-button no-button" id="no-button" type="button">
+              No
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen screen-knew" id="knew-screen" hidden>
+        <div class="knew-burst" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="knew-message">
+          <p class="eyebrow">caught you</p>
+          <h2>I knew it.</h2>
+          <p>Now come here, I saved the soft stuff for you.</p>
+        </div>
+      </section>
+
+      <section class="screen screen-gifts" id="gifts-screen" hidden>
+        <header class="gifts-hero">
+          <figure class="main-gif">
+            <img src="T.gif" alt="A tiny excited friend at the door" />
+          </figure>
+          <div class="hero-copy">
+            <p class="eyebrow">for my favorite person</p>
+            <h2>Open your little love box.</h2>
+            <p>
+              Three things I kept for you: a sound, a truth, and the tiny child
+              we clearly raised with excellent taste.
+            </p>
+          </div>
+        </header>
+
+        <div class="gift-stage">
+          <div class="gift-grid" id="gift-grid">
+            <button
+              class="gift-card gift-card-songs"
+              type="button"
+              data-gift="songs"
+              aria-controls="songs-panel"
+              aria-expanded="false"
+            >
+              <span class="gift-card-bg" aria-hidden="true">
+                <img src="gift.jpg" alt="" />
+              </span>
+              <span class="gift-lid" aria-hidden="true"></span>
+              <span class="gift-ribbon" aria-hidden="true"></span>
+              <span class="gift-sparkles" aria-hidden="true"></span>
+              <span class="gift-meta">
+                <span class="gift-number">gift 01</span>
+                <span class="gift-label">What song reminds me of you</span>
+                <span class="gift-hint">sealed soundtrack</span>
+              </span>
+            </button>
+
+            <button
+              class="gift-card gift-card-thoughts"
+              type="button"
+              data-gift="thoughts"
+              aria-controls="thoughts-panel"
+              aria-expanded="false"
+            >
+              <span class="gift-card-bg" aria-hidden="true">
+                <img src="gift.jpg" alt="" />
+              </span>
+              <span class="gift-lid" aria-hidden="true"></span>
+              <span class="gift-ribbon" aria-hidden="true"></span>
+              <span class="gift-sparkles" aria-hidden="true"></span>
+              <span class="gift-meta">
+                <span class="gift-number">gift 02</span>
+                <span class="gift-label">What do I think about you</span>
+                <span class="gift-hint">sealed confession</span>
+              </span>
+            </button>
+
+            <button
+              class="gift-card gift-card-child"
+              type="button"
+              data-gift="child"
+              aria-controls="child-panel"
+              aria-expanded="false"
+            >
+              <span class="gift-card-bg" aria-hidden="true">
+                <img src="gift.jpg" alt="" />
+              </span>
+              <span class="gift-lid" aria-hidden="true"></span>
+              <span class="gift-ribbon" aria-hidden="true"></span>
+              <span class="gift-sparkles" aria-hidden="true"></span>
+              <span class="gift-meta">
+                <span class="gift-number">gift 03</span>
+                <span class="gift-label">Our fav child</span>
+                <span class="gift-hint">sealed cuteness</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <section class="gift-panel" id="songs-panel" data-panel="songs" hidden>
+          <div class="panel-heading">
+            <p class="eyebrow">the soundtrack</p>
+            <h3>Two songs, because one was not enough.</h3>
+          </div>
+
+          <div class="music-list">
+            <article class="track-card track-card-505">
+              <figure class="track-cover">
+                <img src="505.jpg" alt="505 song thumbnail" />
+              </figure>
+              <div class="track-info">
+                <p class="track-kicker">late-night thought</p>
+                <h4>505</h4>
+                <p>For the part of you that feels impossible to stop missing.</p>
+                <audio
+                  controls
+                  preload="metadata"
+                  src="505%20-%20Artics%20Monkeys%20(Lyrics%20Video)%20%5BiTIoo438brM%5D.m4a"
+                ></audio>
+              </div>
+            </article>
+
+            <article class="track-card track-card-cry">
+              <figure class="track-cover">
+                <img src="cry.jpg" alt="Cry song thumbnail" />
+              </figure>
+              <div class="track-info">
+                <p class="track-kicker">soft-focus feeling</p>
+                <h4>Cry</h4>
+                <p>For the quiet, gentle part of you that stays in my head.</p>
+                <audio
+                  controls
+                  preload="metadata"
+                  src="Cry%20-%20Cigarettes%20After%20Sex%20%5B3XqqkrJENB4%5D.m4a"
+                ></audio>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="gift-panel" id="thoughts-panel" data-panel="thoughts" hidden>
+          <div class="panel-heading">
+            <p class="eyebrow">my honest answer</p>
+            <h3>What I think about you</h3>
+          </div>
+          <div class="love-note">
+            <p>
+              I think you are the kind of person who makes ordinary things feel
+              like they have a secret glow. You are cute in the obvious ways,
+              but also in the dangerous little ways - the way you exist in my
+              day, the way your name changes my mood, the way even silence feels
+              less empty when it is yours.
+            </p>
+            <p>
+              I like your softness. I like your chaos. I like the version of me
+              that shows up around you. Mostly, I think loving you feels less
+              like a decision and more like something my heart already did
+              before I could act normal about it.
+            </p>
+          </div>
+        </section>
+
+        <section class="gift-panel" id="child-panel" data-panel="child" hidden>
+          <div class="panel-heading">
+            <p class="eyebrow">our fav child</p>
+            <h3>The gallery of peak cuteness</h3>
+          </div>
+          <div class="photo-gallery" id="photo-gallery">
+            <button class="photo-tile" type="button" data-photo="1.jpg">
+              <img src="1.jpg" alt="Our favorite child photo 1" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="2.jpg">
+              <img src="2.jpg" alt="Our favorite child photo 2" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="3.jpg">
+              <img src="3.jpg" alt="Our favorite child photo 3" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="4.jpg">
+              <img src="4.jpg" alt="Our favorite child photo 4" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="5.jpg">
+              <img src="5.jpg" alt="Our favorite child photo 5" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="6.jpg">
+              <img src="6.jpg" alt="Our favorite child photo 6" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="7.jpg">
+              <img src="7.jpg" alt="Our favorite child photo 7" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="8.jpg">
+              <img src="8.jpg" alt="Our favorite child photo 8" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="9.jpg">
+              <img src="9.jpg" alt="Our favorite child photo 9" />
+            </button>
+            <button class="photo-tile" type="button" data-photo="10.jpg">
+              <img src="10.jpg" alt="Our favorite child photo 10" />
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo">
+        &times;
+      </button>
+      <img id="lightbox-image" src="" alt="" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
